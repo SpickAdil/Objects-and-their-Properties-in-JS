@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object properties</title>
+</head>
+<body>
+    <center><h1>JS Objects and Their Properties</h1></center>
+
+    <h2 id="line1"></h2>
+    <h2 id="line2"></h2>
+
+    <script>
+
+        var person1 = {
+            Name: "Adil",
+            Age: 14,
+            Nation: "Pakistan"
+        }
+        var person2 = {
+            Name: "John",
+            Age: 15,
+            Nation: "USA"
+        }
+
+        document.getElementById("line1").innerHTML = "My name is " + person1.Name + " and I am " + person1.Age + " years old. I am from " + person1.Nation + ". <br>"
+        document.getElementById("line2").innerHTML = "My name is " + person2.Name + " and I am " + person2.Age + " years old. I am from " + person2.Nation + "."
+    </script>
+</body>
+</html>
